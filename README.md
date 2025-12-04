@@ -85,7 +85,8 @@ plot(pmin, Rmax3);
 
 ## Output
 
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/eb11323a-acb3-44db-98ee-fb47cd45e9b4" />
+![9 ac](https://github.com/user-attachments/assets/bb298098-f67b-4867-bb2a-40a077331d27)
+
 
 
 
